@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "functions": {
+    "finalproject/*.php": {
+      "runtime": "vercel-php@0.7.1"
+    }
+  },
+  "routes": [
+    {
+      "src": "^/$",
+      "dest": "/finalproject/index.php"
+    },
+    {
+      "src": "^/(css|js|image)/(.*)$",
+      "dest": "/finalproject/$1/$2"
+    },
+    {
+      "src": "^/books\.json$",
+      "dest": "/finalproject/books.json"
+    },
+    {
+      "src": "^/([^/]+\.php)$",
+      "dest": "/finalproject/$1"
+    },
+    {
+      "src": "^/finalproject/(.*)$",
+      "dest": "/finalproject/$1"
+    }
+  ]
+}
